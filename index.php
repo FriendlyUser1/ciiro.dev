@@ -24,7 +24,7 @@
 			<div class="col">
 				<header>
 					<img
-						src="/img/github.png"
+						src="/img/edgy.jpg"
 						alt="Felix"
 						class="rounded portrait" />
 					<div class="title">
